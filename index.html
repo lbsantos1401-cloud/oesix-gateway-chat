@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Protótipo da interface de chat do OESIX Gateway.">
+  <title>OESIX Gateway — Chat</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="OESIX Gateway">
+        <div class="brand-mark" aria-hidden="true">O</div>
+        <div class="brand-text">
+          <strong>OESIX Gateway</strong>
+          <span>Interface de comunicação</span>
+        </div>
+      </div>
+
+      <button class="icon-button" id="newChatButton" type="button"
+              aria-label="Iniciar nova conversa" title="Nova conversa">
+        <span aria-hidden="true">＋</span>
+      </button>
+    </header>
+
+    <main class="chat-area" id="chatArea">
+      <section class="welcome" id="welcome" aria-labelledby="welcomeTitle">
+        <div class="welcome-mark" aria-hidden="true">O</div>
+        <h1 id="welcomeTitle">Como posso ajudar?</h1>
+        <p>Esta interface já está preparada para receber a API futuramente.</p>
+      </section>
+
+      <div class="messages" id="messages" aria-live="polite" aria-label="Mensagens da conversa"></div>
+    </main>
+
+    <footer class="composer-area">
+      <form class="composer" id="chatForm" autocomplete="off">
+        <label class="sr-only" for="messageInput">Digite sua mensagem</label>
+        <textarea
+          id="messageInput"
+          name="message"
+          rows="1"
+          maxlength="12000"
+          placeholder="Mensagem..."
+          aria-label="Mensagem"
+          spellcheck="true"
+        ></textarea>
+
+        <button class="send-button" id="sendButton" type="submit"
+                aria-label="Enviar mensagem" title="Enviar">
+          <span aria-hidden="true">↑</span>
+        </button>
+      </form>
+      <div class="composer-note">Protótipo local · conexão com a API será adicionada depois</div>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
